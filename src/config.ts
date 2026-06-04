@@ -5,7 +5,7 @@ export const siteConfig = {
   accentColor: "#1d4ed8",
   social: {
     email: "Richard.Karl.Fuchs@gmail.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
+    linkedin: "https://linkedin.com/in/richard-karl-fuchs",
     github: "https://github.com/RichardKarlFuchs",
   },
   aboutMe:
